@@ -1,0 +1,27 @@
+{
+  "name": "cloudpos-backend",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "ts-node index.ts",
+    "dev": "nodemon index.ts",
+    "db:init": "ts-node scripts/initDb.ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "pg": "^8.11.3",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1",
+    "nodemon": "^3.0.1",
+    "@types/node": "^20.8.2",
+    "@types/express": "^4.17.18",
+    "@types/pg": "^8.10.3",
+    "@types/jsonwebtoken": "^9.0.3",
+    "@types/cors": "^2.8.14"
+  }
+}

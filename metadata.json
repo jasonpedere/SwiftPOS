@@ -1,0 +1,5 @@
+{
+  "name": "CloudPOS MVP",
+  "description": "A multi-tenant, mobile-first Cloud POS system featuring strict data isolation, offline-ready architecture, and instant onboarding.",
+  "requestFramePermissions": []
+}
