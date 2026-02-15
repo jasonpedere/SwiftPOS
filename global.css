@@ -1,0 +1,29 @@
+/* Global styles for SwiftPOS */
+body {
+  overscroll-behavior-y: contain;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Example: Custom scrollbar for modern look */
+::-webkit-scrollbar {
+  width: 8px;
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+  border-radius: 4px;
+}
+
+/* Tailwind utility override example */
+.bg-primary {
+  background-color: #2563eb !important;
+}
+.text-primary {
+  color: #2563eb !important;
+}

@@ -55,6 +55,12 @@ app.post('/api/categories', async (req, res) => {
     const result = await client.query(
       'INSERT INTO categories (tenant_id, name) VALUES ($1, $2) RETURNING *',
       [tenantId, name]
+    // Supabase client setup
+    import { createClient } from '@supabase/supabase-js';
+
+    const supabaseUrl = 'https://vwaaahrjkobajjwklosy.supabase.co';
+    const supabaseKey = 'sb_publishable_2qnMYPjMQDULg3LAa2yQCA_fUCZW3DU';
+    export const supabase = createClient(supabaseUrl, supabaseKey);
     );
     res.json(result.rows[0]);
   } catch (err) {
