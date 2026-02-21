@@ -8,10 +8,24 @@ This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/drive/1QDWcr2i-N2xte5I3QxiBe0CKVnvFUuPS
 
-## Run Locally
+
+## Deploy to Vercel
+
+1. [Sign up for Vercel](https://vercel.com/signup) if you don't have an account.
+2. Push your project to a GitHub repository.
+3. Go to [Vercel Dashboard](https://vercel.com/dashboard) and import your repository.
+4. Vercel will auto-detect your frontend (Vite/React) and backend (API routes in backend/).
+5. Set any environment variables (e.g., `DATABASE_URL`, `GEMINI_API_KEY`) in the Vercel dashboard.
+6. Deploy!
+
+### Project Structure for Vercel
+- Frontend: Served from root (Vite build)
+- Backend: API routes in `backend/` (serverless functions)
+- Configuration: `vercel.json` for custom routing
+
+### Local Development
 
 **Prerequisites:**  Node.js
-
 
 1. Install dependencies:
    `npm install`
