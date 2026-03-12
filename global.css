@@ -1,8 +1,7 @@
 /* Global styles for SwiftPOS */
 /* Version: 2026-02-21 */
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
 body {
   overscroll-behavior-y: contain;
 }
