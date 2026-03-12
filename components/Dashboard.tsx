@@ -147,7 +147,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ tenant, user, onBack }) =>
              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
               <div className="bg-white p-6 rounded-lg shadow-sm">
                 <h3 className="text-sm font-medium text-gray-500">Total Revenue</h3>
-                <p className="text-2xl font-bold text-gray-900">${orders.reduce((sum, o) => sum + o.total, 0).toFixed(2)}</p>
+                <p className="text-2xl font-bold text-gray-900">₱{orders.reduce((sum, o) => sum + o.total, 0).toFixed(2)}</p>
               </div>
               <div className="bg-white p-6 rounded-lg shadow-sm">
                 <h3 className="text-sm font-medium text-gray-500">Total Orders</h3>
@@ -156,7 +156,7 @@ export const Dashboard: React.FC<DashboardProps> = ({ tenant, user, onBack }) =>
               <div className="bg-white p-6 rounded-lg shadow-sm">
                 <h3 className="text-sm font-medium text-gray-500">Avg. Order Value</h3>
                 <p className="text-2xl font-bold text-gray-900">
-                  ${orders.length > 0 ? (orders.reduce((sum, o) => sum + o.total, 0) / orders.length).toFixed(2) : '0.00'}
+                  ₱{orders.length > 0 ? (orders.reduce((sum, o) => sum + o.total, 0) / orders.length).toFixed(2) : '0.00'}
                 </p>
               </div>
             </div>
